@@ -32,7 +32,7 @@ private fun entryWord(number: Int): String {
 }
 
 @Composable
-fun PassHolderCard(pass: PassDetails, modifier: Modifier) {
+fun PassHolderCard(pass: PassDetails, modifier: Modifier = Modifier) {
     val visitor = pass.visitor
     val from = pass.validFrom
     val to = pass.validTo
