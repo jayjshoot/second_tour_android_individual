@@ -8,6 +8,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.colorResource
+import androidx.compose.ui.unit.dp
 import ru.nto.guestmanagement.mobile.R
 import ru.nto.guestmanagement.mobile.data.TimeProvider
 import ru.nto.guestmanagement.mobile.model.PassData
@@ -50,11 +51,9 @@ fun PassAccessPanel(
     val color = colorResource(id = statusColorRes)
 
     Column(
-        modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(
-            androidx.compose.ui.unit.dp(16)
-        )
-    ) {
+    modifier = modifier,
+    verticalArrangement = Arrangement.spacedBy(16.dp)
+) {
         Text(
             text = statusText,
             color = color,
